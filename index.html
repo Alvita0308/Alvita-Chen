@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hi! I'm Alvita — a curious mind who loves coding, music, and more. Carat 💎" />
+  <title>💎 Alvita's World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== FLOATING DIAMONDS (SVT element) ===== -->
+  <div class="diamonds-bg" aria-hidden="true">
+    <span class="dia d1">💎</span>
+    <span class="dia d2">✦</span>
+    <span class="dia d3">💎</span>
+    <span class="dia d4">⋆</span>
+    <span class="dia d5">💎</span>
+    <span class="dia d6">✦</span>
+    <span class="dia d7">💎</span>
+    <span class="dia d8">⋆</span>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">💎 Alvita</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero"    class="nav-link active">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+        <li><a href="#gallery" class="nav-link">Fun Facts</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Hello, I'm ✦</p>
+      <h1 class="hero-title">Alvita <span class="gradient-text">💎</span></h1>
+      <p class="hero-desc">A curious mind who loves <span class="rotating-word" id="rotating-word">coding</span>.</p>
+
+      <!-- Caratbong decoration (SVT element) -->
+      <div class="caratbong-wrap" id="caratbong-anim">
+        <img src="caratbong.png" alt="Caratbong" class="caratbong-img" />
+        <div class="caratbong-glow"></div>
+      </div>
+
+      <div class="hero-btns">
+        <a href="#hobbies" class="btn btn-primary" id="hero-explore-btn">Explore My World</a>
+        <a href="#contact" class="btn btn-outline"  id="hero-contact-btn">Say Hello 👋</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who Am I?</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal-item" id="about-card">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-emoji">🌟</div>
+          </div>
+          <div class="about-text">
+            <p>Hi there! I'm a student passionate about technology, creativity, and exploring new things every day. I believe learning never stops — whether it's picking up a new skill, diving into a good book, or trying a new recipe.</p>
+            <p>I enjoy blending my interest in <strong>technology</strong> with creative hobbies to make cool projects. Oh, and I'm also a proud <strong>Carat 💎</strong> — a fan of <strong>SEVENTEEN</strong>!</p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num" data-target="15">0</span>+
+                <span class="stat-label">Hobbies</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="3">0</span>+
+                <span class="stat-label">Years Coding</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="100">0</span>%
+                <span class="stat-label">Passion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Miniteen group (SVT element) -->
+        <div class="miniteen-side reveal-item">
+          <img src="miniteen_group.png" alt="Miniteen SEVENTEEN" class="miniteen-side-img" />
+          <p class="miniteen-caption">✦ Carat Since 2024 · SEVENTEEN 💎 ✦</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOBBIES ===== -->
+  <section id="hobbies">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Love</span>
+        <h2 class="section-title">My <span class="gradient-text">Hobbies</span></h2>
+      </div>
+      <div class="hobbies-grid" id="hobbies-grid">
+
+        <div class="hobby-card" id="hobby-coding">
+          <div class="hobby-icon">💻</div>
+          <h3>Coding</h3>
+          <p>Building websites, apps, and games. I love turning ideas into real projects with code.</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            <span>90%</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-music">
+          <div class="hobby-icon">🎵</div>
+          <h3>Music</h3>
+          <p>Playing piano and listening to K-pop (especially SEVENTEEN 💎!) and a wide range of genres.</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            <span>75%</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-reading">
+          <div class="hobby-icon">📚</div>
+          <h3>Reading</h3>
+          <p>Science fiction, mysteries, and tech non-fiction are my favourites. Books open new worlds.</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            <span>80%</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-photography">
+          <div class="hobby-icon">📷</div>
+          <h3>Photography</h3>
+          <p>Capturing everyday moments and finding beauty in ordinary things through a lens.</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            <span>65%</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-cooking">
+          <div class="hobby-icon">🍳</div>
+          <h3>Cooking</h3>
+          <p>Experimenting with new recipes from different cuisines. Food is art you can eat!</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            <span>70%</span>
+          </div>
+        </div>
+
+        <!-- SVT hobby card -->
+        <div class="hobby-card hobby-svt" id="hobby-kpop">
+          <div class="hobby-icon">💎</div>
+          <h3>K-pop / Carat</h3>
+          <p>Proud Carat & SEVENTEEN stan! Bias: Mingyu 💕 My bias wrecker: Wonwoo.</p>
+          <div class="hobby-skill">
+            <div class="skill-bar"><div class="skill-fill" data-width="100"></div></div>
+            <span>100%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUN FACTS ===== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fun Stuff</span>
+        <h2 class="section-title">Fun <span class="gradient-text">Facts</span> About Me</h2>
+      </div>
+      <div class="facts-grid" id="facts-grid">
+        <div class="fact-card reveal-item" id="fact-1">
+          <span class="fact-emoji">🌙</span>
+          <p>I'm a night owl — my best ideas come after midnight!</p>
+        </div>
+        <div class="fact-card reveal-item" id="fact-2">
+          <span class="fact-emoji">☕</span>
+          <p>I need at least one cup of tea before I can function in the morning.</p>
+        </div>
+        <div class="fact-card reveal-item" id="fact-3">
+          <span class="fact-emoji">💎</span>
+          <p>I'm a proud Carat! SEVENTEEN has been my comfort group since 2024.</p>
+        </div>
+        <div class="fact-card reveal-item" id="fact-4">
+          <span class="fact-emoji">🎮</span>
+          <p>I enjoy puzzle and strategy games — my brain loves a good challenge.</p>
+        </div>
+        <div class="fact-card reveal-item" id="fact-5">
+          <span class="fact-emoji">🌱</span>
+          <p>I have a small collection of indoor plants I take care of with love.</p>
+        </div>
+        <div class="fact-card reveal-item" id="fact-6">
+          <span class="fact-emoji">🎤</span>
+          <p>My favourite SVT era? Sector 17 / Face the Sun — pure perfection!</p>
+        </div>
+      </div>
+
+      <!-- Miniteen Mingyu (SVT element) -->
+      <div class="mingyu-banner reveal-item" id="mingyu-banner">
+        <img src="miniteen_mingyu.png" alt="Miniteen Mingyu" class="mingyu-mini-img" />
+        <div class="mingyu-text">
+          <p class="mingyu-label">💕 My Bias</p>
+          <h3>Kim Mingyu <span class="gradient-text">김민규</span></h3>
+          <p class="mingyu-desc">SEVENTEEN · Hip Hop Unit · Visual · 187cm · the prettiest boy with bangs down 💕</p>
+        </div>
+        <img src="caratbong.png" alt="Caratbong" class="caratbong-banner" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Say <span class="gradient-text">Hello!</span> 👋</h2>
+      </div>
+      <div class="contact-box reveal-item" id="contact-box">
+        <p class="contact-intro">Want to chat, collaborate, or talk about SEVENTEEN? Drop me a message! 💎</p>
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="e.g. Alex 💎" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="e.g. alex@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Write something nice... or tell me your SVT bias! 🎤" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="send-btn">Send Message 💌</button>
+          <p class="form-feedback" id="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <img src="caratbong.png" alt="Caratbong" class="footer-stick" />
+      <p class="footer-main">Made with <span class="heart">💕</span> by Alvita &nbsp;·&nbsp; 2026</p>
+      <p class="footer-svt">세상에서 제일 예쁜 것들은 다 우리 17 💎</p>
+      <p class="footer-sub">Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
